@@ -1,5 +1,5 @@
-Install Visual Studio Code
+Install Visual Studio Code <br />
 https://www.youtube.com/watch?v=bpZKIIruuqE
 
-Install GUI Compiler
-https://www.youtube.com/watch?v=d2K2Cp8BJx0
+Install GUI Compiler <br />
+https://www.youtube.com/watch?v=VUyBY72mwrQ
