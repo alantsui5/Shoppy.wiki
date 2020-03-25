@@ -1,3 +1,3 @@
-Use The Command Below to install Angular
+Go through the website to install angular
 
 https://www.zeolearn.com/magazine/setup-angular-windows
