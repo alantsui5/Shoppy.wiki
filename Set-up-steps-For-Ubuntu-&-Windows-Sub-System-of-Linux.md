@@ -1,4 +1,4 @@
-Welcome to the Shoppy wiki!
+Use The Command Below to install Angular
 
 ```
 sudo apt update
